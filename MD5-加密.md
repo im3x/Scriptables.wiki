@@ -1,7 +1,7 @@
 代码来自开源库：
 https://github.com/brix/crypto-js
 
-我经过了简单的修改，可以直接放到 Scriptable 里运行
+我做了简单的修改，可以直接放到 Scriptable 里运行
 
 ``` js
   md5 (STRING) {
