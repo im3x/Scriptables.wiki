@@ -16,7 +16,7 @@
 ``` js
 const webview = new WebView()
 await webview.loadURL("https://m.jd.com")
-const cookie = webview.evaluateJavaScript("document.cookie")
+const cookie = await webview.evaluateJavaScript("document.cookie")
 
 console.log("cookie="+cookie)
 
